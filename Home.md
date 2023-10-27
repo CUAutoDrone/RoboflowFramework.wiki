@@ -10,6 +10,10 @@ Link to Roboflow Docs: https://docs.roboflow.com/
 
 The link to the current Roboflow Object Detection Project is: https://universe.roboflow.com/cu-autonomous-drone/platform-object-detection-54twa
 
+## Roboflow Project
+
+Now contains 10 training credits and space for about 10,000 images.
+
 ## Video Links
 
 Getting started with Roboflow: https://www.youtube.com/watch?v=O-ZPxTpb2Yg
