@@ -15,3 +15,8 @@ The link to the current Roboflow Object Detection Project is: https://universe.r
 Getting started with Roboflow: https://www.youtube.com/watch?v=O-ZPxTpb2Yg
 
 ## File Descriptions
+
+* Roboflow_Notes contains notes on using Roboflow and its API
+* Train will eventually contain code for training a model on colab
+* Train_with_Roboflow will contain code for training a model with Roboflow API
+* UpdatingDatatoRoboflow will contain code that adds imageds to Roboflow dataset
